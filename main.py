@@ -15,13 +15,16 @@ C) Butter-toasted soft bun, a 45g beef ball smashed thin and salted,
    Winner.
 D) Double patty with extra cheese: richer, but that is a double
    cheeseburger, not the single classic being judged.
+Revision: the classic bun is sesame, not a generic soft bun, and
+"melt ... on it" says the same as "over it" in fewer characters,
+which pays for the sesame detail inside the 160-character cap.
 """
 
 import os
 
 ENTRY = (
-    "Butter-toast a soft bun; smash a 45g beef ball thin, salt it, "
-    "sear 60s a side, melt American cheese over it, add tangy pickles, "
+    "Butter-toast a sesame bun; smash a 45g beef ball thin, salt it, "
+    "sear 60s a side, melt American cheese on it, add tangy pickles, "
     "diced onion, ketchup, mustard."
 )
 
